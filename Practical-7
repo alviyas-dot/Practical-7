@@ -1,0 +1,107 @@
+<html>
+<head>
+    <title>Kalpana Chawla Tribute</title>
+    <style>
+        body {
+           
+            background-color: Black; 
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        
+        .nav-bar {
+            background-color: DarkSlateGrey;
+            padding: 15px;
+            border-bottom: 5px solid Orange; 
+        }
+
+        .nav-bar a {
+            color: White;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        
+        .content-box {
+            background-color: White;
+            width: 80%;
+            margin: 40px auto; 
+            padding: 20px;
+            border: 4px solid Grey;
+            border-radius: 20px; 
+        }
+
+        .profile-photo {
+            width: 250px; 
+            border: 5px solid Orange;
+            margin: 20px;
+        }
+
+        h1 {
+            color: DarkRed;
+        }
+
+        h3 {
+            color: Navy;
+            border-bottom: 2px solid LightGrey;
+            padding-bottom: 5px;
+        }
+
+        p {
+            color: Black;
+            line-height: 1.5; 
+        }
+
+        footer {
+            color: Silver;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav-bar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Achievements</a>
+    </div>
+
+    <div class="content-box">
+        
+        <h1>Kalpana Chawla</h1>
+        <p><i>The First Indian Woman in Space</i></p>
+
+        <img src="C:\Users\Students\Desktop\kalpana.jpg">
+
+        <h3>Early Life</h3>
+        <p>
+            Kalpana was born in Karnal, India. She loved looking at the stars 
+            and dreaming about flying planes. She studied hard to become 
+            an Aerospace Engineer.
+        </p>
+
+        <h3>NASA Missions</h3>
+        <p>
+            In 1997, she flew on the Space Shuttle Columbia. She was a 
+            hero who showed that girls can do anything they dream of. 
+            She spent many days in space doing science experiments.
+        </p>
+
+        <h3>Her Legacy</h3>
+        <p>
+            Even though she is no longer with us, she continues to inspire 
+            students across India and the world to "reach for the stars."
+        </p>
+
+    </div>
+
+    <footer>
+        Created with respect for a true hero.
+    </footer>
+
+</body>
+</html>
